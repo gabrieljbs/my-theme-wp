@@ -139,6 +139,13 @@ html {
 	z-index: 1;
 }
 
+.front-page .introduction {
+	display: flex;
+	justify-content: center;
+	flex-direction: column;
+	padding-bottom: 20px;
+}
+
 .front-page .introduction .container {
 	display: flex;
 	flex-direction: row;
@@ -172,14 +179,39 @@ html {
 
 }
 
-.front-page .introduction .container .text .bnt-to-do-list {
+.bnt-to-do-list {
 	background-color: #4AC959;
 	color: #FFF;
 	font-size: 24px;
-	padding: 10px 20px;
+	padding: 17px 32px;
+	font-weight: 600;
+	cursor: pointer;
+	transition: background 0.3s;
 	border-radius: 8px;
+	text-decoration: none;
 	width: 300px;
 	height: 64px;
+}
+
+.bnt-to-do-list:hover {
+	background-color: #000;
+	color: #43a047;
+
+}
+
+.bnt-to-do-list:visited {
+	color: #FFF;
+}
+
+.bnt-to-do-list:focus {
+	outline: none;
+
+}
+
+.icon-scroll {
+	margin: auto;
+	width: 25px;
+	height: 40px;
 }
 
 @media (max-width: 368px) {
@@ -312,7 +344,7 @@ html {
 	line-height: 2;
 }
 
-.plan button {
+.bnt-plan {
 	background-color: #000;
 	color: white;
 	border: none;
@@ -322,10 +354,21 @@ html {
 	border-radius: 6px;
 	cursor: pointer;
 	font-size: 24px;
+	transition: background 0.3s;
+	text-decoration: none;
 }
 
-.plan button:hover {
+.bnt-plan:hover {
 	background-color: #3ea94c;
+}
+
+.bnt-plan:visited {
+	color: #FFF;
+}
+
+.bnt-plan:focus {
+	outline: none;
+
 }
 
 
@@ -391,8 +434,7 @@ html {
 }
 
 .slide {
-	flex: 0 0 33.3333%;
-	max-width: 360px;
+	width: 360px;
 	padding-bottom: 10px;
 	border-radius: 18px;
 	display: flex;
@@ -403,9 +445,14 @@ html {
 	background-color: #FFF;
 }
 
+.slide-image-container {
+	width: 360px;
+	height: 200px;
+}
+
 .slide .icone-coopers {
 	position: absolute;
-	top: 40.7%;
+	top: 170px;
 	right: 10%;
 	width: 49px;
 	height: 56px;
@@ -477,7 +524,7 @@ html {
 		border-radius: 12px;
 	}
 
-	.bg h1{
+	.bg h1 {
 		margin-top: 0;
 	}
 
@@ -489,20 +536,6 @@ html {
 		padding: 10px;
 	}
 
-	.slide {
-		flex: 0 0 100%;
-		max-width: 90%;
-
-	}
-
-	.slide .icone-coopers {
-		position: absolute;
-		top: auto;
-		bottom: 43%;
-		right: 10px;
-		width: 40px;
-		height: auto;
-	}
 
 	.carousel-dots {
 		margin-top: 20px;
@@ -646,6 +679,7 @@ textarea {
 .btn-submit {
 	border: none;
 	padding: 20px;
+	margin-top: 40px;
 	font-weight: 700;
 	font-size: 16px;
 	color: #FFF !important;

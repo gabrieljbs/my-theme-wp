@@ -14,16 +14,19 @@ $campos = get_fields($front_id); // pega todos os campos dessa página
                 <h1><?php echo esc_html($campos['titulo_introducao']); ?></h1>
                 <h2><?php echo esc_html($campos['subtitulo_introducao']); ?></h2>
                 <h6><?php echo esc_html($campos['descricao_introducao']); ?></h6>
-                <button class="bnt-to-do-list"> <?php echo esc_html($campos['botao_introducao'] ?? 'Meet the to-do list'); ?></button>
+                <a href="#to-do" class="bnt-to-do-list">
+                    <?php echo esc_html($campos['bnt_introducao']); ?>
+                </a>
             </div>
 
             <img src="<?php echo esc_url($campos['image_introducao']['url']); ?>" alt="imagen">
 
         </div>
+        <img class="icon-scroll" src="<?php echo get_template_directory_uri() ?>/assets/images/icon-scroll.png" alt="">
     </section>
 
 
-    <section class="to-do">
+    <section class="to-do" id="to-do">
         <div class="container">
             <h1><?php echo esc_html($campos['list_title']); ?></h1>
             <h4><?php echo esc_html($campos['list_text']); ?></h4>
@@ -49,10 +52,10 @@ $campos = get_fields($front_id); // pega todos os campos dessa página
                 </ul>
             </div>
 
-            <button>get in touch</button>
+            <a href="#forms" class="bnt-plan">get in touch</a>
         </div>
 
-         <div class="card">
+        <div class="card">
             <div class="price">
                 <h1><?php echo esc_html($campos['pro_price']); ?></h1>
                 <h2><?php echo esc_html($campos['pro_title']); ?></h2>
@@ -68,8 +71,8 @@ $campos = get_fields($front_id); // pega todos os campos dessa página
                     <li><?php echo esc_html($campos['pro_benefit_5']); ?></li>
                 </ul>
             </div>
+            <a href="#forms" class="bnt-plan">get in touch</a>
 
-            <button>get in touch</button>
         </div>
         <div class="lateral">
             <img src="<?php echo get_template_directory_uri() ?>/assets/images/lateral.png" alt="image">
@@ -83,68 +86,61 @@ $campos = get_fields($front_id); // pega todos os campos dessa página
         </div>
         <div class="carousel-track">
             <div class="slide">
-                <img class="icone-coopers" src="<?php echo get_template_directory_uri() ?>/assets/images/icone-coopers.png" alt="">
-                <img src="<?php echo get_template_directory_uri() ?>/assets/images/Image.png">
-                <div class="function"> function</div>
-                <h1>Organize your daily job enhance your life performance</h1>
+                <div class="slide-image-container">
+                    <img class="main-image" src="<?php echo esc_url($campos['image_slide_1']['url']); ?>" alt="">
+                    <img class="icone-coopers" src="<?php echo get_template_directory_uri() ?>/assets/images/icone-coopers.png" alt="">
+                </div>
+                <div class="function">function</div>
+                <h1><?php echo esc_html($campos['text_slide_1']); ?></h1>
                 <b>read more</b>
             </div>
             <div class="slide">
-                <img class="icone-coopers" src="<?php echo get_template_directory_uri() ?>/assets/images/icone-coopers.png" alt="">
-                <img src="<?php echo get_template_directory_uri() ?>/assets/images/Image1.png">
-                <div class="function"> function</div>
-                <h1>Organize your daily job enhance your life performance</h1>
+                <div class="slide-image-container">
+                    <img class="icone-coopers" src="<?php echo get_template_directory_uri() ?>/assets/images/icone-coopers.png" alt="">
+                    <img src="<?php echo esc_url($campos['image_slide_2']['url']); ?>">
+                </div>
+                <div class="function">function</div>
+                <h1><?php echo esc_html($campos['text_slide_2']); ?></h1>
                 <b>read more</b>
             </div>
             <div class="slide">
-                <img class="icone-coopers" src="<?php echo get_template_directory_uri() ?>/assets/images/icone-coopers.png" alt="">
-                <img src="<?php echo get_template_directory_uri() ?>/assets/images/Image2.png">
-                <div class="function"> function</div>
-                <h1>Organize your daily job enhance your life performance</h1>
+                <div class="slide-image-container">
+                    <img class="main-image" src="<?php echo esc_url($campos['image_slide_3']['url']); ?>" alt="">
+                    <img class="icone-coopers" src="<?php echo get_template_directory_uri() ?>/assets/images/icone-coopers.png" alt="">
+                </div>
+                <div class="function">function</div>
+                <h1><?php echo esc_html($campos['text_slide_3']); ?></h1>
+                <b>read more</b>
+            </div>
+
+            <div class="slide">
+                <div class="slide-image-container">
+                    <img class="main-image" src="<?php echo esc_url($campos['image_slide_1']['url']); ?>" alt="">
+                    <img class="icone-coopers" src="<?php echo get_template_directory_uri() ?>/assets/images/icone-coopers.png" alt="">
+                </div>
+                <div class="function">function</div>
+                <h1><?php echo esc_html($campos['text_slide_1']); ?></h1>
                 <b>read more</b>
             </div>
             <div class="slide">
-                <img class="icone-coopers" src="<?php echo get_template_directory_uri() ?>/assets/images/icone-coopers.png" alt="">
-                <img src="<?php echo get_template_directory_uri() ?>/assets/images/Image.png">
-                <div class="function"> function</div>
-                <h1>Organize your daily job enhance your life performance</h1>
+                <div class="slide-image-container">
+                    <img class="icone-coopers" src="<?php echo get_template_directory_uri() ?>/assets/images/icone-coopers.png" alt="">
+                    <img src="<?php echo esc_url($campos['image_slide_2']['url']); ?>">
+                </div>
+                <div class="function">function</div>
+                <h1><?php echo esc_html($campos['text_slide_2']); ?></h1>
                 <b>read more</b>
             </div>
             <div class="slide">
-                <img class="icone-coopers" src="<?php echo get_template_directory_uri() ?>/assets/images/icone-coopers.png" alt="">
-                <img src="<?php echo get_template_directory_uri() ?>/assets/images/Image1.png">
-                <div class="function"> function</div>
-                <h1>Organize your daily job enhance your life performance</h1>
+                <div class="slide-image-container">
+                    <img class="main-image" src="<?php echo esc_url($campos['image_slide_3']['url']); ?>" alt="">
+                    <img class="icone-coopers" src="<?php echo get_template_directory_uri() ?>/assets/images/icone-coopers.png" alt="">
+                </div>
+                <div class="function">function</div>
+                <h1><?php echo esc_html($campos['text_slide_3']); ?></h1>
                 <b>read more</b>
             </div>
-            <div class="slide">
-                <img class="icone-coopers" src="<?php echo get_template_directory_uri() ?>/assets/images/icone-coopers.png" alt="">
-                <img src="<?php echo get_template_directory_uri() ?>/assets/images/Image2.png">
-                <div class="function"> function</div>
-                <h1>Organize your daily job enhance your life performance</h1>
-                <b>read more</b>
-            </div>
-            <div class="slide">
-                <img class="icone-coopers" src="<?php echo get_template_directory_uri() ?>/assets/images/icone-coopers.png" alt="">
-                <img src="<?php echo get_template_directory_uri() ?>/assets/images/Image.png">
-                <div class="function"> function</div>
-                <h1>Organize your daily job enhance your life performance</h1>
-                <b>read more</b>
-            </div>
-            <div class="slide">
-                <img class="icone-coopers" src="<?php echo get_template_directory_uri() ?>/assets/images/icone-coopers.png" alt="">
-                <img src="<?php echo get_template_directory_uri() ?>/assets/images/Image1.png">
-                <div class="function"> function</div>
-                <h1>Organize your daily job enhance your life performance</h1>
-                <b>read more</b>
-            </div>
-            <div class="slide">
-                <img class="icone-coopers" src="<?php echo get_template_directory_uri() ?>/assets/images/icone-coopers.png" alt="">
-                <img src="<?php echo get_template_directory_uri() ?>/assets/images/Image2.png">
-                <div class="function"> function</div>
-                <h1>Organize your daily job enhance your life performance</h1>
-                <b>read more</b>
-            </div>
+
 
         </div>
 
@@ -153,7 +149,7 @@ $campos = get_fields($front_id); // pega todos os campos dessa página
 
 
     <section class="forms">
-        <form action="">
+        <form action="" id="forms">
             <div class="form-header">
                 <img src="<?php echo get_template_directory_uri() ?>/assets/images/image3.png" alt="profile" class="profile-img">
                 <div class="obj"></div>
@@ -190,6 +186,7 @@ $campos = get_fields($front_id); // pega todos os campos dessa página
     </section>
 
     <?php get_footer(); ?>
+
     <script>
         const track = document.querySelector('.carousel-track');
         const dotsContainer = document.querySelector('.carousel-dots');
